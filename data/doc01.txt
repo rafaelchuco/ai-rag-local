@@ -1,0 +1,5 @@
+RAG (Retrieval-Augmented Generation) es una técnica de inteligencia artificial que combina la recuperación de información con la generación de texto.
+
+Primero se busca información relevante en documentos externos, luego esa información se usa como contexto para que el modelo genere una respuesta más precisa.
+
+RAG se utiliza para reducir alucinaciones y mejorar la calidad de las respuestas en sistemas basados en modelos de lenguaje.

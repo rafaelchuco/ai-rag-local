@@ -1,0 +1,5 @@
+Los embeddings son representaciones numéricas de texto en forma de vectores.
+
+Permiten medir la similitud entre palabras o frases basándose en su significado.
+
+Los embeddings se utilizan en sistemas de búsqueda semántica, recomendación y en arquitecturas como RAG.

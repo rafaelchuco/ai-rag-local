@@ -1,7 +1,7 @@
 import ollama
 
 # Leer archivo
-with open("../data/data.txt", "r") as f:
+with open("../data/doc01.txt", "r") as f:
     context = f.read()
 
 while True:

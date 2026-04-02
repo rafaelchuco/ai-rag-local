@@ -1,0 +1,9 @@
+LangChain es un framework para desarrollar aplicaciones basadas en modelos de lenguaje.
+
+Permite conectar modelos de lenguaje con fuentes de datos externas, herramientas y lógica personalizada.
+
+LangChain se usa comúnmente para crearLos embeddings son representaciones numéricas de texto en forma de vectores.
+
+Permiten medir la similitud entre palabras o frases basándose en su significado.
+
+Los embeddings se utilizan en sistemas de búsqueda semántica, recomendación y en arquitecturas como RAG. sistemas RAG, agentes inteligentes y flujos de trabajo con múltiples pasos.
